@@ -213,7 +213,7 @@ Dane sprzedawcy w demo są **fikcyjne i oczywiście nieprawdziwe**, żeby nie po
 - **Na stronie:** pole e-mail + osobna, **niezaznaczona** zgoda: „Chcę otrzymywać informacje o nowościach i promocjach Bio & Health e-mailem. Mogę w każdej chwili zrezygnować”. Po zapisie e-mail z linkiem potwierdzającym (double opt-in). W każdej wiadomości link „Wypisz się”.
 - **Dlaczego tak:** wysyłanie informacji handlowych e-mailem wymaga wcześniejszej zgody, której nie można łączyć z akceptacją regulaminu. Potwierdzenie linkiem dowodzi, że zgodę dał właściciel adresu.
 - **Podstawa:** Prawo komunikacji elektronicznej, art. 398 [S4]; RODO art. 6 ust. 1 lit. a, art. 7 [S1].
-- **W demo:** formularz pokazowy, bez wysyłki.
+- **W demo:** ✅ formularz pokazowy na `produkt.html` oraz od 03.12.2026 popup w dwóch wersjach (`src/popup.{js,css}`): A = −10% na pierwsze zakupy jednorazowe, B = checklista „5 pytań przed zakupem”. Zgoda niezaznaczona i osobna od przycisku, X 50×50 px od początku, „Nie teraz”, Esc. Niemodalny (nie blokuje strony); dopiero po zamknięciu banera cookies; komputer po 12 s aktywnej wizyty, telefon po 50% przewinięcia jako pasek u dołu; nie na karcie produktu, w koszyku, ankiecie i informacjach; przerwa 7 dni po zamknięciu, po zapisie nie wraca (localStorage `bh-popup`: wersja, data zamknięcia, zapis — bez adresu e-mail). Bez GA4 i bez wysyłki. Pokaz: `?popup=a`, `?popup=b`, `?popup=reset`.
 
 ---
 

@@ -1,5 +1,6 @@
 @import '@fontsource-variable/onest';
 @import './wspolne.css';
+@import './popup.css';
 
 /* Paleta i typografia robocze — do podmiany, gdy grupa ustali identyfikację marki.
    Czcionki systemowe: zero pobierania z zewnątrz (RODO, wydajność). */

@@ -1,6 +1,7 @@
 // Działy sklepu i Strefa wiedzy: treść jest w HTML (czytają ją wyszukiwarki i asystenci AI).
 // Tu tylko menu i kalkulator białka w artykule „Białko na redukcji”.
 import './wspolne.js';
+import './popup.js';
 
 const formularz = document.getElementById('kalk-formularz');
 if (formularz) {

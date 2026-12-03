@@ -1,6 +1,7 @@
 /* Działy sklepu i poradnik (BC6: SEO / GEO). Kierunek wizualny: docs/DESIGN.md */
 @import '@fontsource-variable/onest';
 @import './wspolne.css';
+@import './popup.css';
 
 :root {
   --biel: #ffffff;
